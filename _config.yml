@@ -374,9 +374,9 @@ filtered_bibtex_keywords:
     preview,
     preview_alt,
     selected,
+    self_author_note,
     slides,
     supp,
-    title_note,
     video,
     website,
   ]
