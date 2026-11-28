@@ -2,6 +2,17 @@
   url:
   color: "#64748b"
 
+"Preprint":
+  color: "#64748b"
+
+"T-RL":
+  url: https://www.ieee-ras.org/publications/t-rl/
+  color: "#00629b"
+
+"T-RO":
+  url: https://www.ieee-ras.org/publications/t-ro/
+  color: "#00629b"
+
 "Science Robotics":
   url: https://www.science.org/journal/scirobotics
   color: "#b4233a"

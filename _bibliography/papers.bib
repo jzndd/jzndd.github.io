@@ -91,39 +91,39 @@
   status={published}
 }
 
-@unpublished{yu2026zprl,
-  abbr={Under Review},
+@article{yu2026zprl,
+  abbr={T-RL},
   title={Beyond Action Residuals: Real-World Robot Policy Steering via Bottleneck Latent Reinforcement Learning},
   author={Yu*, Dongjie and Lei*, Kun and Jiang, Zhennan and Pan, Jia and Xu, Huazhe},
-  journal={Under Review},
+  journal={IEEE Transactions on Robot Learning},
   abstract={Z-Perturbation Reinforcement Learning (ZPRL) steers pre-trained robot policies through compact bottleneck latents instead of applying residuals directly in action space. The frozen base policy is adapted online through learned latent perturbations, improving sample efficiency and producing smoother behavior across simulation and four real-world manipulation tasks.},
   year={2026},
-  month={May},
   primaryClass={cs.RO},
   selected={true},
   preview={https://manutdmoon.github.io/ZPRL/static/images/overview.jpg},
-  url={https://arxiv.org/abs/2605.19919},
+  url={https://doi.org/10.1109/TRL.2026.3753532},
+  doi={10.1109/TRL.2026.3753532},
   arxiv={2605.19919},
   html={https://manutdmoon.github.io/ZPRL/},
   code={https://github.com/manutdmoon/ZPRL},
-  status={preprint}
+  status={published}
 }
 
-@unpublished{chen2026poco,
-  abbr={Under Review},
+@article{chen2026poco,
+  abbr={T-RO},
   title={Posterior Optimization with Clipped Objective for Bridging Efficiency and Stability in Generative Policy Learning},
   author={Chen, Yuhui and Li, Haoran and Jiang, Zhennan and Qin, Yuxing and Wan, Yuxuan and Liu, Weiheng and Zhao, Dongbin},
-  journal={Under Review},
+  journal={IEEE Transactions on Robotics},
   abstract={Posterior Optimization with Clipped Objective (POCO) casts generative policy improvement as likelihood-free posterior inference. Its implicit expectation-maximization procedure, clipped surrogate objective, and offline-to-online training paradigm combine efficient data reuse with stable updates for diffusion, flow-matching, and vision-language-action policies.},
   year={2026},
-  month={Apr},
+  note={Accepted for publication},
   primaryClass={cs.RO},
   selected={true},
   preview={https://cccedric.github.io/assets/img/publication_preview/POCO.png},
   url={https://arxiv.org/abs/2604.01860},
   arxiv={2604.01860},
   html={https://cccedric.github.io/poco/},
-  status={preprint}
+  status={published}
 }
 
 @inproceedings{jiang2026wovr,
@@ -141,4 +141,36 @@
   arxiv={2602.13977},
   pdf={WoVR.pdf},
   status={published}
+}
+
+@unpublished{zhou2026wovrplus,
+  abbr={Preprint},
+  title={WoVR+: World Model as Reliable Simulator for Versatile VLA Policy Optimization with RL},
+  author={Zhou*, Shangqing and Jiang*, Zhennan and Ma, Ning and Fu, Xin and Zheng, Yupeng and Tian, Shuai and Li, Huangrui and Liu, Jiahao and Yu, Chao and Xia, Zhongpu and Li, Haoran and Zhao, Dongbin},
+  abstract={WoVR+ extends world-model-based reinforcement learning to vision-language-action policies that use multiple camera views and proprioception. It combines a world model aligned with those inputs, temporally coherent exploration, and stage-local rollouts to support policy improvement on real-robot tasks and long-horizon manipulation.},
+  year={2026},
+  month={Oct},
+  primaryClass={cs.RO},
+  selected={true},
+  preview={https://youmo445.github.io/WoVR_Plus.github.io/assets/figures/extensions-latest.png},
+  url={https://arxiv.org/abs/2610.17922},
+  arxiv={2610.17922},
+  html={https://youmo445.github.io/WoVR_Plus.github.io/},
+  status={preprint}
+}
+
+@unpublished{zheng2026ila,
+  abbr={Preprint},
+  title={Interaction Latents as Actions for Contact-Rich Manipulation},
+  author={Zheng*, Yuhang and Zang*, Yujie and Liu*, Yuchen and Zheng, Yupeng and Jiang, Zhennan and Xing, Zebin and Tian, Shuai and Gu, Songen and Guo, Jingxiang and Gao, Chen and Xia, Zhongpu and Yan, Shuicheng},
+  abstract={ILA encodes motion, contact, and force over time in a shared latent action representation for contact-rich manipulation. The same representation supports action generation and expert-guided offline policy improvement. Experiments across three policy families and four real-world tasks report higher success rates than tactile-conditioned direct-action baselines.},
+  year={2026},
+  month={Oct},
+  primaryClass={cs.RO},
+  selected={true},
+  preview={https://mrsecant.github.io/ILA/proj_page/assets/images/teaser.png},
+  url={https://arxiv.org/abs/2610.18855},
+  arxiv={2610.18855},
+  html={https://mrsecant.github.io/ILA/proj_page/},
+  status={preprint}
 }
