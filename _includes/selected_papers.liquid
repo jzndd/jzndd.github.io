@@ -1,21 +1,15 @@
-{% comment %}
-  <div class="publications">
-    {% bibliography --group_by none --query @*[selected=true]* %}
-  </div>
-{% endcomment %}
-
 <div class="publications">
   <div class="publication-group-heading">
-    <h3>Peer-reviewed &amp; Accepted</h3>
-    <span>Published research</span>
+    <h3>Featured Papers</h3>
   </div>
-  {% bibliography --group_by none --query @*[selected=true && status=published]* %}
+  {% include publication_contributions.liquid %}
+  {% bibliography --group_by none --query @*[selected=featured]* %}
 
   <div class="publication-group-heading">
     <h3>Preprints &amp; Under Review</h3>
     <span>Latest work</span>
   </div>
-  {% bibliography --group_by none --query @*[selected=true && status=preprint]* %}
+  {% bibliography --group_by none --query @*[selected=preprint && status=preprint]* %}
 
   <div class="publication-group-heading invited-talks-heading">
     <h3>Invited Talks</h3>

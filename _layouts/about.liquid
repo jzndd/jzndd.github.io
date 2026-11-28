@@ -64,15 +64,18 @@ layout: default
             <p class="section-kicker">Research</p>
             <h2 id="selected-publications-title">Selected Publications</h2>
           </div>
-          {% if site.scholar_userid %}
-            <a
-              class="section-link"
-              href="https://scholar.google.com/citations?user={{ site.scholar_userid }}"
-              aria-label="View all publications on Google Scholar"
-            >
-              Google Scholar ↗
-            </a>
-          {% endif %}
+          <div class="section-links">
+            <a class="section-link" href="{{ '/publications/' | relative_url }}">Publication List</a>
+            {% if site.scholar_userid %}
+              <a
+                class="section-link"
+                href="https://scholar.google.com/citations?user={{ site.scholar_userid }}"
+                aria-label="View all publications on Google Scholar"
+              >
+                Google Scholar ↗
+              </a>
+            {% endif %}
+          </div>
         </div>
         {% include selected_papers.liquid %}
       </section>

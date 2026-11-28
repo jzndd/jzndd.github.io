@@ -11,15 +11,19 @@ profile:
   more_info:
 
 news: false # includes a list of news items
-selected_papers: true # includes a list of papers marked as "selected={true}"
+selected_papers: true
 social: true # includes social icons at the bottom of the page
+
+scholar:
+  sort_by: [homepage_order, year, month]
+  order: ascending
 ---
 
 <div class="about-intro" markdown="1">
 
 I am **Zhennan Jiang (江震南)**, a Ph.D. student in Computer Applications Technology at the Institute of Automation, Chinese Academy of Sciences ([CASIA](https://ia.cas.cn/)). I am fortunate to be advised by [Prof. Dongbin Zhao](https://ia.cas.cn/rcdw/yjy/202404/t20240422_7129930.html) (IEEE Fellow) and [Dr. Haoran Li](https://ia.cas.cn/rcdw/fyjy/202404/t20240422_7129926.html). I am also a joint-training student at Zhongguancun Academy ([ZGCA](https://www.bza.edu.cn/en)), working with [Prof. Chao Yu](https://nicsefc.ee.tsinghua.edu.cn/people/ChaoYu) in the [Embodied Decision Intelligence Lab (EDI Lab)](https://thusigs-edi-lab.github.io/) at Tsinghua University.
 
-I recently joined [Anyverse Dynamics](https://anyverse.com/) as a RA. My mentor is [Zhongpu Xia](https://openreview.net/profile?id=~Zhongpu_Xia1), and my work focuses on scalable RL post-training for robot policies using action-conditioned world models.
+I recently joined [Anyverse Dynamics](https://anyverse.com/) as an RA. My mentor is [Zhongpu Xia](https://openreview.net/profile?id=~Zhongpu_Xia1), and my work focuses on scalable RL post-training for robot policies using action-conditioned world models.
 
 My goal is to build a reliable, efficient, and generalizable System 1 for real-world robots.
 

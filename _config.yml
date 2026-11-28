@@ -252,7 +252,6 @@ exclude:
   - _pages/about_einstein.md
   - _pages/dropdown.md
   - _pages/repositories.md
-  - _pages/publications.md
   - _pages/projects.md
   - _pages/news.md
 keep_files:
@@ -367,6 +366,7 @@ filtered_bibtex_keywords:
     blog,
     code,
     google_scholar_id,
+    homepage_order,
     html,
     inspirehep_id,
     pdf,
@@ -375,6 +375,7 @@ filtered_bibtex_keywords:
     selected,
     slides,
     supp,
+    title_note,
     video,
     website,
   ]
